@@ -1,0 +1,10 @@
+# Ignore sensitive config
+config/db.php
+.env
+
+# Ignore dependencies
+/vendor/
+node_modules/
+
+# Ignore logs
+*.log
